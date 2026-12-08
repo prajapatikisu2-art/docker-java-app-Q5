@@ -1,6 +1,6 @@
 public class App {
     public String greet() {
-        return "Hello from Docker Java App!";
+        return "Hello from Jenkins Automation!";
     }
 
     public static void main(String[] args) {
