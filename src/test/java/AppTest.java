@@ -9,7 +9,7 @@ public class AppTest {
         App app = new App();
 
         assertEquals(
-            "Hello from Docker Java App!",
+            "Hello from Jenkins Automation!",
             app.greet()
         );
     }
